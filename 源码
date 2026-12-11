@@ -156,7 +156,7 @@ Section5:CreateButton({
     end,
 })
 
-local Section5a = Tab5:CreateSection({ Name = "Dxe查看服务器" })
+local Section5a = Tab5:CreateSection({ Name = "Dxe调试面板" })
 Section5a:CreateButton({
     Name = "中文版Dex",
     Description = "可能被检测出来但是全翻译加更多功能",
@@ -166,7 +166,7 @@ Section5a:CreateButton({
 })
 
 Section5a:CreateButton({
-    Name = "Dex加强版",
+    Name = "Dex防检测",
     Description = "增加了防检测功能更少中文比较少",
     Callback = function()
         loadstring(game:HttpGet("https://github.com/czp86263-del/Dex-RE-/releases/download/Dex/Dex.RE++.lua"))()
