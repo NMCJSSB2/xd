@@ -115,6 +115,14 @@ Section3:CreateButton({
         loadstring(game:HttpGet('https://raw.githubusercontent.com/NMCJSSB2/114514/refs/heads/main/action%20control.lua'))()
     end,
 })
+
+Section3:CreateButton({
+    Name = "R63",
+    Description = "压抑完了",
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/NMCJSSB2/114514/refs/heads/main/R63.lua'))()
+    end,
+})
 -- ─────────────────────────────────────────────────────────
 --  搞人
 -- ─────────────────────────────────────────────────────────
@@ -145,6 +153,23 @@ Section5:CreateButton({
     Description = "英文版功能更强 不容易被检测出来",
     Callback = function()
         loadstring(game:HttpGet('https://raw.githubusercontent.com/infyiff/backup/main/SimpleSpyV3/main.lua', true))()
+    end,
+})
+
+local Section5a = Tab5:CreateSection({ Name = "Dxe查看服务器" })
+Section5a:CreateButton({
+    Name = "中文版Dex",
+    Description = "可能被检测出来但是全翻译加更多功能",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/snmwdd/DexPlusPlusPlusPlus/refs/heads/main/script.lua"))()
+    end,
+})
+
+Section5a:CreateButton({
+    Name = "Dex加强版",
+    Description = "增加了防检测功能更少中文比较少",
+    Callback = function()
+        loadstring(game:HttpGet("https://github.com/czp86263-del/Dex-RE-/releases/download/Dex/Dex.RE++.lua"))()
     end,
 })
 -- ─────────────────────────────────────────────────────────
