@@ -100,6 +100,14 @@ Section2a:CreateButton({
 
 local Section3 = Tab3:CreateSection({ Name = "娱乐" })
 Section3:CreateButton({
+    Name = "死亡动画",
+    Description = "让你的死亡有动画效果",
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/NMCJSSB2/114514/refs/heads/main/Death%20visual%20animation'))()
+    end,
+})
+
+Section3:CreateButton({
     Name = "改动画包",
     Description = "可以免费用R15的动画包",
     Callback = function()
