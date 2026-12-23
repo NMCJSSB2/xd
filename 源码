@@ -123,6 +123,14 @@ Section3:CreateButton({
         loadstring(game:HttpGet('https://raw.githubusercontent.com/NMCJSSB2/114514/refs/heads/main/R63.lua'))()
     end,
 })
+
+Section3:CreateButton({
+    Name = "斯安威斯坦",
+    Description = "真的很帅",
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/NMCJSSB2/114514/refs/heads/main/Cyberpunk.lua'))()
+    end,
+})
 -- ─────────────────────────────────────────────────────────
 --  搞人
 -- ─────────────────────────────────────────────────────────
